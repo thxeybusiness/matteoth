@@ -159,20 +159,22 @@ body {
 .titre .point { color: var(--bleu-clair); -webkit-text-fill-color: var(--bleu-clair); animation: bat 2.4s ease-in-out infinite; }
 
 /* ============================================================
-   MRR — l'ouverture, puis les trois formations
+   MRR — l'ouverture, puis les formations
    ============================================================ */
 .contenu { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 .ouverture { padding: clamp(40px, 7vh, 72px) 0 0; text-align: center; }
 .ouverture .titre { font-size: clamp(1.9rem, 5vw, 3.6rem); }
 
-/* Trois formations côte à côte, l'une sous l'autre au téléphone — jamais
-   trois colonnes écrasées. */
+/* Deux formations côte à côte, l'une sous l'autre au téléphone — jamais
+   deux colonnes écrasées. La grille est bornée et centrée : étalées sur
+   toute la largeur, deux cartes seules s'étireraient en bandeaux. */
 .formations {
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
+  max-width: 760px; margin-left: auto; margin-right: auto;
   margin-top: clamp(40px, 6vw, 64px);
   animation: monte 1.1s var(--ease) 0.24s both;
 }
-/* La carte N'EST PAS un lien : JDS et CLM ont deux destinations (une fois,
+/* La carte N'EST PAS un lien : JDS a deux destinations (une fois,
    deux fois), et deux destinations ne tiennent pas dans un lien. Le bouton
    principal prend toute la largeur : la cible reste large au pouce.
    Le liseré est un dégradé (padding + fond), pas une ombre : plus lumineux

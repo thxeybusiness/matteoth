@@ -29,7 +29,7 @@
   <link rel="preload" href="/assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/fonts.css" />
   <link rel="preload" href="/aulne/fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/site.css?v=26" />
+  <link rel="stylesheet" href="/assets/site.css?v=27" />
   <script>document.documentElement.classList.add("js");</script>
 </head>
 
@@ -95,7 +95,7 @@
       Le travail, c'est trouver des acheteurs : du contenu sur les réseaux et des messages privés.
     </p>
 
-    <p class="cadeau"><span class="cadeau-ico" aria-hidden="true">+</span>Accompagnement offert avec JDS et CLM</p>
+    <p class="cadeau"><span class="cadeau-ico" aria-hidden="true">+</span>Accompagnement offert avec JDS</p>
     <div class="suite"><a class="acheter" href="/mrr">Voir les formations <span aria-hidden="true">&rarr;</span></a></div>
   </section>
 
@@ -126,17 +126,16 @@
            elle-même les formations qu'elle conseille, dans l'ordre où on les
            montre (data-offre). Pour changer la règle, on change ces
            attributs ; le script ne décide rien. Les bornes sont les PRIX
-           ENTIERS (35, 127, 300 €) : 64 € et 150 € ne sont que des
-           mensualités, rappelées en petit sur la pastille. -->
+           ENTIERS (40, 127 €) : 64 € n'est qu'une mensualité, rappelée en
+           petit sur la pastille. CLM a été retirée à la demande de Matteo. -->
       <fieldset class="champ" data-etape="2">
         <legend>
           Ce que tu peux investir pour démarrer
           <span class="aide">Je ne te conseillerai rien au-dessus.</span>
         </legend>
         <div class="pastilles">
-          <input type="radio" name="budget" id="b0" data-offre="jds cfs" value="35 à 127 €" /><label for="b0">35 – 127 €</label>
-          <input type="radio" name="budget" id="b1" data-offre="jds clm" value="127 à 300 €" /><label for="b1">127 – 300 €<span class="x2">(ou en 2 fois)</span></label>
-          <input type="radio" name="budget" id="b2" data-offre="clm jds" value="300 € et plus" /><label for="b2">300 € et plus<span class="x2">(ou en 2 fois)</span></label>
+          <input type="radio" name="budget" id="b0" data-offre="jds cfs" value="40 à 127 €" /><label for="b0">40 – 127 €</label>
+          <input type="radio" name="budget" id="b1" data-offre="jds" value="127 € et plus" /><label for="b1">127 € et plus<span class="x2">(ou en 2 fois)</span></label>
         </div>
       </fieldset>
 
@@ -255,6 +254,6 @@
          fond bleu du site sous le marine d'Aulne. -->
     <p class="aulne-pied">matteoth.com</p>
   </section>
-  <script src="/assets/questionnaire.js?v=4" defer></script>
+  <script src="/assets/questionnaire.js?v=5" defer></script>
 </body>
 </html>

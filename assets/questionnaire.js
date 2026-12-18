@@ -17,17 +17,13 @@
   var OFFRES = {
     cfs: { nom: "CFS", page: "/mrr#cfs",
       raison: "Des modules vidéo pour commencer un business en ligne avec un petit budget.",
-      une: { prix: "35 €", achat: "https://vendras.app/@matteo-roth/mon-produit-2" } },
+      une: { prix: "40 €", achat: "https://vendras.app/@matteo-roth/mon-produit-2" } },
     jds: { nom: "JDS", page: "/mrr#jds",
       raison: "Des modules vidéo pour développer un business en ligne avec un budget moyen. Accompagnement offert.",
       // Consigne de Matteo : la JDS conseillée s'accompagne de la CFS offerte.
       offert: "+ CFS offerte",
       une:  { prix: "127 €", achat: "https://vendras.app/@matteo-roth/mon-produit" },
-      deux: { prix: "2 × 64 €", achat: "https://vendras.app/@matteo-roth/mon-produit-3" } },
-    clm: { nom: "CLM", page: "/mrr#clm",
-      raison: "Des modules vidéo pour développer ton business en ligne et scale, avec un budget plus haut. Accompagnement offert.",
-      une:  { prix: "300 €", achat: "https://mtodigit.store/shop/95ce8405-564e-4250-8bbf-a395b533d876" },
-      deux: { prix: "2 × 150 €", achat: "https://mtodigit.store/shop/93f2d0aa-79a2-4eda-8ba8-99dbb790da8d" } }
+      deux: { prix: "2 × 64 €", achat: "https://vendras.app/@matteo-roth/mon-produit-3" } }
   };
   var MODES = { une: "En une fois", deux: "En deux fois" };
   // Un prix ne se coupe jamais : « 2 × / 150 € » sur deux lignes se lit mal.

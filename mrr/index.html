@@ -7,12 +7,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 
   <title>MRR — Matteo</title>
-  <meta name="description" content="Trois formations en modules vidéo pour lancer ou développer un business en ligne : CFS, JDS et CLM." />
+  <meta name="description" content="Deux formations en modules vidéo pour lancer ou développer un business en ligne : CFS et JDS." />
   <link rel="canonical" href="https://matteoth.com/mrr" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://matteoth.com/mrr" />
   <meta property="og:title" content="MRR — Matteo" />
-  <meta property="og:description" content="Trois formations en modules vidéo pour lancer ou développer un business en ligne : CFS, JDS et CLM." />
+  <meta property="og:description" content="Deux formations en modules vidéo pour lancer ou développer un business en ligne : CFS et JDS." />
   <meta property="og:locale" content="fr_FR" />
 
   <!-- Tous dérivés d'une seule photo par scripts/marque.py. -->
@@ -28,7 +28,7 @@
   <link rel="preload" href="/assets/fonts/general-sans-700.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/fonts.css" />
-  <link rel="stylesheet" href="/assets/site.css?v=26" />
+  <link rel="stylesheet" href="/assets/site.css?v=27" />
   <script>document.documentElement.classList.add("js");</script>
 </head>
 
@@ -52,15 +52,15 @@
 
   <main class="contenu">
     <header class="ouverture">
-      <h1 class="titre">Trois<br />formations</h1>
+      <h1 class="titre">Deux<br />formations</h1>
       <p class="accroche">selon ton budget.</p>
-      <!-- Consigne de Matteo : JDS et CLM sont livrées avec un
-           accompagnement offert, pas CFS. Dit une fois ici, et rappelé sur
-           les deux cartes concernées, sous le prix, là où l'on décide. -->
-      <p class="cadeau"><span class="cadeau-ico" aria-hidden="true">+</span>Accompagnement offert avec JDS et CLM</p>
+      <!-- Consigne de Matteo : JDS est livrée avec un accompagnement
+           offert, pas CFS. Dit une fois ici, et rappelé sur la carte JDS,
+           sous le prix, là où l'on décide. CLM a été retirée à sa demande. -->
+      <p class="cadeau"><span class="cadeau-ico" aria-hidden="true">+</span>Accompagnement offert avec JDS</p>
     </header>
 
-    <!-- LES TROIS FORMATIONS, TELLES QUE MATTEO LES A DONNÉES : nom, ce
+    <!-- LES FORMATIONS, TELLES QUE MATTEO LES A DONNÉES : nom, ce
          qu'elle contient et pour qui, prix, lien d'achat. Rien d'autre n'est
          écrit — pas de résultat promis, pas de « la plus choisie ».
 
@@ -78,10 +78,10 @@
         <span class="budget">Petit budget</span>
         <h2>CFS</h2>
         <p class="quoi">Modules vidéo explicatifs, pour les personnes qui veulent commencer un business en ligne avec un petit budget.</p>
-        <p class="prix">35&nbsp;€</p>
+        <p class="prix">40&nbsp;€</p>
         <!-- CFS n'a PAS d'accompagnement (consigne de Matteo). La ligne reste,
              vide et masquée : sans elle, le prix de CFS descendrait d'un cran
-             par rapport à ceux de JDS et CLM. -->
+             par rapport à celui de JDS. -->
         <p class="offert vide" aria-hidden="true">&nbsp;</p>
         <div class="deux-fois"><span>Paiement en une fois</span></div>
         <a class="acheter" href="https://vendras.app/@matteo-roth/mon-produit-2" target="_blank" rel="noopener">Acheter CFS <span aria-hidden="true">&rarr;</span></a>
@@ -93,19 +93,10 @@
         <p class="prix">127&nbsp;€</p>
         <!-- La CFS offerte avec la JDS (consigne de Matteo) tient sur la MÊME
              ligne que l'accompagnement : une ligne de plus décalerait les
-             boutons de JDS par rapport à ceux de CFS et CLM. -->
+             boutons de JDS par rapport à celui de CFS. -->
         <p class="offert">+ accompagnement et CFS offerts</p>
         <div class="deux-fois"><a aria-label="Payer JDS en deux fois : 2 × 64 €, 128 € au total" href="https://vendras.app/@matteo-roth/mon-produit-3" target="_blank" rel="noopener">ou 2&nbsp;×&nbsp;64&nbsp;€ (128&nbsp;€)</a></div>
         <a class="acheter" href="https://vendras.app/@matteo-roth/mon-produit" target="_blank" rel="noopener">Acheter JDS <span aria-hidden="true">&rarr;</span></a>
-      </div></article>
-      <article class="formation" id="clm"><div class="formation-corps">
-        <span class="budget">Budget plus haut</span>
-        <h2>CLM</h2>
-        <p class="quoi">Modules vidéo explicatifs, pour les personnes qui veulent développer leur business en ligne avec un budget plus haut, pour scale.</p>
-        <p class="prix">300&nbsp;€</p>
-        <p class="offert">+ accompagnement offert</p>
-        <div class="deux-fois"><a aria-label="Payer CLM en deux fois : 2 × 150 €" href="https://mtodigit.store/shop/93f2d0aa-79a2-4eda-8ba8-99dbb790da8d" target="_blank" rel="noopener">ou 2&nbsp;×&nbsp;150&nbsp;€</a></div>
-        <a class="acheter" href="https://mtodigit.store/shop/95ce8405-564e-4250-8bbf-a395b533d876" target="_blank" rel="noopener">Acheter CLM <span aria-hidden="true">&rarr;</span></a>
       </div></article>
     </section>
   </main>
@@ -137,17 +128,16 @@
            elle-même les formations qu'elle conseille, dans l'ordre où on les
            montre (data-offre). Pour changer la règle, on change ces
            attributs ; le script ne décide rien. Les bornes sont les PRIX
-           ENTIERS (35, 127, 300 €) : 64 € et 150 € ne sont que des
-           mensualités, rappelées en petit sur la pastille. -->
+           ENTIERS (40, 127 €) : 64 € n'est qu'une mensualité, rappelée en
+           petit sur la pastille. CLM a été retirée à la demande de Matteo. -->
       <fieldset class="champ" data-etape="2">
         <legend>
           Ce que tu peux investir pour démarrer
           <span class="aide">Je ne te conseillerai rien au-dessus.</span>
         </legend>
         <div class="pastilles">
-          <input type="radio" name="budget" id="b0" data-offre="jds cfs" value="35 à 127 €" /><label for="b0">35 – 127 €</label>
-          <input type="radio" name="budget" id="b1" data-offre="jds clm" value="127 à 300 €" /><label for="b1">127 – 300 €<span class="x2">(ou en 2 fois)</span></label>
-          <input type="radio" name="budget" id="b2" data-offre="clm jds" value="300 € et plus" /><label for="b2">300 € et plus<span class="x2">(ou en 2 fois)</span></label>
+          <input type="radio" name="budget" id="b0" data-offre="jds cfs" value="40 à 127 €" /><label for="b0">40 – 127 €</label>
+          <input type="radio" name="budget" id="b1" data-offre="jds" value="127 € et plus" /><label for="b1">127 € et plus<span class="x2">(ou en 2 fois)</span></label>
         </div>
       </fieldset>
 
@@ -238,6 +228,6 @@
   <main class="contenu">
     <p class="fin">matteoth.com</p>
   </main>
-  <script src="/assets/questionnaire.js?v=4" defer></script>
+  <script src="/assets/questionnaire.js?v=5" defer></script>
 </body>
 </html>
