@@ -17,13 +17,13 @@
   var OFFRES = {
     cfs: { nom: "CFS", page: "/mrr#cfs",
       raison: "Des modules vidéo pour commencer un business en ligne avec un petit budget.",
-      une: { prix: "35 €", achat: "https://mtodigit.store/shop/3e719a63-a5ea-4c37-821d-4d779d9768d3" } },
+      une: { prix: "35 €", achat: "https://vendras.app/@matteo-roth/mon-produit-2" } },
     jds: { nom: "JDS", page: "/mrr#jds",
       raison: "Des modules vidéo pour développer un business en ligne avec un budget moyen. Accompagnement offert.",
       // Consigne de Matteo : la JDS conseillée s'accompagne de la CFS offerte.
       offert: "+ CFS offerte",
-      une:  { prix: "127 €", achat: "https://mtodigit.store/shop/c63ba0fb-502d-476b-ab03-996b086ca634" },
-      deux: { prix: "2 × 64 €", achat: "https://mtodigit.store/shop/8eb7f9db-8e79-43b5-b6c3-3114b1f535b3" } },
+      une:  { prix: "127 €", achat: "https://vendras.app/@matteo-roth/mon-produit" },
+      deux: { prix: "2 × 64 €", achat: "https://vendras.app/@matteo-roth/mon-produit-3" } },
     clm: { nom: "CLM", page: "/mrr#clm",
       raison: "Des modules vidéo pour développer ton business en ligne et scale, avec un budget plus haut. Accompagnement offert.",
       une:  { prix: "300 €", achat: "https://mtodigit.store/shop/95ce8405-564e-4250-8bbf-a395b533d876" },
